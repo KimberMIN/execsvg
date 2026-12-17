@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" data-execsvg="card">
+  <defs>
+    <linearGradient id="bg-deep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12332B"/>
+      <stop offset="0.55" stop-color="#0E2722"/>
+      <stop offset="1" stop-color="#091A16"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.84" cy="0.18" r="0.62">
+      <stop offset="0" stop-color="#4FB794" stop-opacity="0.32"/>
+      <stop offset="0.55" stop-color="#1B5A49" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#0B1F1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-ball" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F5D38E" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#F5D38E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar-ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4D690"/>
+      <stop offset="0.55" stop-color="#A8E2C4"/>
+      <stop offset="1" stop-color="#4FB794"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: "Avenir Next", "PingFang SC", "Helvetica Neue", sans-serif; }
+      .serif { font-family: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif; }
+      @keyframes bar-breathe { from { transform: scaleY(0.72); } to { transform: scaleY(1); } }
+      @keyframes ring-turn { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes halo-breathe { from { opacity: 0.55; } to { opacity: 1; } }
+      .bar { transform-box: fill-box; transform-origin: 50% 100%; animation: bar-breathe 1.6s ease-in-out infinite alternate; }
+      .play-ring { transform-box: fill-box; transform-origin: 50% 50%; animation: ring-turn 26s linear infinite; }
+      .halo { animation: halo-breathe 3.2s ease-in-out infinite alternate; }
+      svg[data-audio-state="ended"] .bar { animation-play-state: paused; }
+    </style>
+  </defs>
+  <g id="background">
+    <rect width="960" height="560" fill="url(#bg-deep)"/>
+    <rect width="960" height="560" fill="url(#halo)"/>
+    <rect x="28" y="28" width="904" height="504" rx="24" fill="none" stroke="#DEC58C" stroke-opacity="0.26" stroke-width="1"/>
+    <circle class="halo" cx="806" cy="436" r="190" fill="url(#glow-ball)"/>
+  </g>
+  <g id="play-badge" transform="translate(818 152)">
+    <circle class="play-ring" r="42" fill="none" stroke="#E8C984" stroke-width="1.5" stroke-dasharray="3 9" opacity="0.9"/>
+    <circle r="30" fill="#EACB88" fill-opacity="0.14" stroke="#EACB88" stroke-width="1.2"/>
+    <path d="M-7,-10 L12,0 L-7,10 Z" fill="#F6E7BF"/>
+  </g>
+  <g id="heading">
+    <text class="sans" x="84" y="96" font-size="13" letter-spacing="4.5" fill="#E7C786">EXECSVG · CODEAUDIO 04</text>
+    <rect x="84" y="112" width="36" height="2" rx="1" fill="#E7C786" opacity="0.8"/>
+    <text class="serif" x="82" y="218" font-size="88" font-weight="600" fill="#F8F1E2" letter-spacing="4">第一声</text>
+    <text class="sans" x="86" y="262" font-size="16" letter-spacing="1.4" fill="#9FC5B5">C-DCT · 16 kHz · 3.20 s · 101 frames</text>
+  </g>
+  <g id="waveform">
+    <line x1="84" y1="399" x2="876" y2="399" stroke="#BFD9CC" stroke-opacity="0.22" stroke-width="1"/>
+    <rect class="bar" x="87.25" y="287" width="4.5" height="111" rx="2.25" fill="url(#bar-ink)" style="animation-delay:0.0s"/><rect class="bar" x="98.25" y="291" width="4.5" height="107" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.5s"/><rect class="bar" x="109.25" y="302" width="4.5" height="96" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.0s"/><rect class="bar" x="120.25" y="311" width="4.5" height="87" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.5s"/><rect class="bar" x="131.25" y="319" width="4.5" height="79" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.4s"/><rect class="bar" x="142.25" y="326" width="4.5" height="72" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.9s"/><rect class="bar" x="153.25" y="332" width="4.5" height="66" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.4s"/><rect class="bar" x="164.25" y="338" width="4.5" height="60" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.3s"/><rect class="bar" x="175.25" y="342" width="4.5" height="56" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.8s"/><rect class="bar" x="186.25" y="286" width="4.5" height="112" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.3s"/><rect class="bar" x="197.25" y="291" width="4.5" height="107" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.2s"/><rect class="bar" x="208.25" y="302" width="4.5" height="96" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.7s"/><rect class="bar" x="219.25" y="311" width="4.5" height="87" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.2s"/><rect class="bar" x="230.25" y="319" width="4.5" height="79" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.1s"/><rect class="bar" x="241.25" y="326" width="4.5" height="72" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.6s"/><rect class="bar" x="252.25" y="333" width="4.5" height="65" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.1s"/><rect class="bar" x="263.25" y="338" width="4.5" height="60" rx="2.25" fill="url(#bar-ink)" style="animation-delay:0.0s"/><rect class="bar" x="274.25" y="342" width="4.5" height="56" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.5s"/><rect class="bar" x="285.25" y="286" width="4.5" height="112" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.0s"/><rect class="bar" x="296.25" y="291" width="4.5" height="107" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.5s"/><rect class="bar" x="307.25" y="301" width="4.5" height="97" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.4s"/><rect class="bar" x="318.25" y="312" width="4.5" height="86" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.9s"/><rect class="bar" x="329.25" y="319" width="4.5" height="79" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.4s"/><rect class="bar" x="340.25" y="326" width="4.5" height="72" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.3s"/><rect class="bar" x="351.25" y="333" width="4.5" height="65" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.8s"/><rect class="bar" x="362.25" y="338" width="4.5" height="60" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.3s"/><rect class="bar" x="373.25" y="342" width="4.5" height="56" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.2s"/><rect class="bar" x="384.25" y="286" width="4.5" height="112" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.7s"/><rect class="bar" x="395.25" y="291" width="4.5" height="107" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.2s"/><rect class="bar" x="406.25" y="302" width="4.5" height="96" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.1s"/><rect class="bar" x="417.25" y="311" width="4.5" height="87" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.6s"/><rect class="bar" x="428.25" y="319" width="4.5" height="79" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.1s"/><rect class="bar" x="439.25" y="327" width="4.5" height="71" rx="2.25" fill="url(#bar-ink)" style="animation-delay:0.0s"/><rect class="bar" x="450.25" y="333" width="4.5" height="65" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.5s"/><rect class="bar" x="461.25" y="337" width="4.5" height="61" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.0s"/><rect class="bar" x="472.25" y="342" width="4.5" height="56" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.5s"/><rect class="bar" x="483.25" y="286" width="4.5" height="112" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.4s"/><rect class="bar" x="494.25" y="292" width="4.5" height="106" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.9s"/><rect class="bar" x="505.25" y="302" width="4.5" height="96" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.4s"/><rect class="bar" x="516.25" y="311" width="4.5" height="87" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.3s"/><rect class="bar" x="527.25" y="320" width="4.5" height="78" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.8s"/><rect class="bar" x="538.25" y="326" width="4.5" height="72" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.3s"/><rect class="bar" x="549.25" y="332" width="4.5" height="66" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.2s"/><rect class="bar" x="560.25" y="338" width="4.5" height="60" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.7s"/><rect class="bar" x="571.25" y="342" width="4.5" height="56" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.2s"/><rect class="bar" x="582.25" y="286" width="4.5" height="112" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.1s"/><rect class="bar" x="593.25" y="291" width="4.5" height="107" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.6s"/><rect class="bar" x="604.25" y="302" width="4.5" height="96" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.1s"/><rect class="bar" x="615.25" y="311" width="4.5" height="87" rx="2.25" fill="url(#bar-ink)" style="animation-delay:0.0s"/><rect class="bar" x="626.25" y="319" width="4.5" height="79" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.5s"/><rect class="bar" x="637.25" y="326" width="4.5" height="72" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.0s"/><rect class="bar" x="648.25" y="332" width="4.5" height="66" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.5s"/><rect class="bar" x="659.25" y="338" width="4.5" height="60" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.4s"/><rect class="bar" x="670.25" y="342" width="4.5" height="56" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.9s"/><rect class="bar" x="681.25" y="286" width="4.5" height="112" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.4s"/><rect class="bar" x="692.25" y="291" width="4.5" height="107" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.3s"/><rect class="bar" x="703.25" y="302" width="4.5" height="96" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.8s"/><rect class="bar" x="714.25" y="311" width="4.5" height="87" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.3s"/><rect class="bar" x="725.25" y="319" width="4.5" height="79" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.2s"/><rect class="bar" x="736.25" y="326" width="4.5" height="72" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.7s"/><rect class="bar" x="747.25" y="332" width="4.5" height="66" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.2s"/><rect class="bar" x="758.25" y="338" width="4.5" height="60" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.1s"/><rect class="bar" x="769.25" y="342" width="4.5" height="56" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.6s"/><rect class="bar" x="780.25" y="347" width="4.5" height="51" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.1s"/><rect class="bar" x="791.25" y="349" width="4.5" height="49" rx="2.25" fill="url(#bar-ink)" style="animation-delay:0.0s"/><rect class="bar" x="802.25" y="353" width="4.5" height="45" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.5s"/><rect class="bar" x="813.25" y="355" width="4.5" height="43" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.0s"/><rect class="bar" x="824.25" y="359" width="4.5" height="39" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.5s"/><rect class="bar" x="835.25" y="363" width="4.5" height="35" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.4s"/><rect class="bar" x="846.25" y="367" width="4.5" height="31" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.9s"/><rect class="bar" x="857.25" y="370" width="4.5" height="28" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-1.4s"/><rect class="bar" x="868.25" y="374" width="4.5" height="24" rx="2.25" fill="url(#bar-ink)" style="animation-delay:-0.3s"/>
+    <text class="sans" x="84" y="430" font-size="11" letter-spacing="2" fill="#7FA595">0.0s</text>
+    <text class="sans" x="876" y="430" font-size="11" letter-spacing="2" text-anchor="end" fill="#7FA595">3.20s</text>
+  </g>
+  <g id="footer">
+    <text class="sans" x="84" y="498" font-size="11.5" letter-spacing="2.4" fill="#7FA595">CodeImage · CodeVideo · CodeLanguage · CodeAudio</text>
+    <text class="sans" x="876" y="498" font-size="11.5" letter-spacing="2.4" text-anchor="end" fill="#7FA595">ExecSVG 1.0</text>
+  </g>
+  <audio xmlns="urn:audio-mdct" profile="mdct-r16000-h512-q9-legacybg" rate="16000" samples="51200" duration="3.2s" noiseGain="0.5" peak="0.99"><g id="mdct-main"><g at="0s" gainDb="-19"><cosine at="0s" gainOffsetDb="0" bins="7:-1 9:1,2,2,2,1 15:-1 17:1,-1,-1 21:1 23:-1,1,2,1,-1,1,2,-3,-6 32:-9,-9,-8,-4,3,3,1,-1,1,1,-1,-1 46:-1,-1 49:1 52:1,1 55:-1,1,1,-1,-1 61:1,-1,-2,2,4,5,5,4,2,-1,-1 74:-1,-1 77:1 81:1 96:1,1,1,-1,-2,-2,-2,-1"/><cosine at="0.032s" gainOffsetDb="6" bins="9:-1,-3,-2,1,-1 26:-1 28:-1,1,-1,-3 32:7,-9,-6,-2,2,-1,-1 41:1,-1 62:1,-1 65:1,-4,-5,1,-1,-1,1 97:1,-1,-1,-3,2,-1"/><cosine at="0.064s" gainOffsetDb="8" bins="9:-1,3,-2,-1 25:-1,-1,1,1,-1,-1,2 32:4,9,-5,2,1,-1,-1,1,1,-1 65:-1,3,4,-1 99:-2,1,1"/><cosine at="0.096s" gainOffsetDb="3" bins="8:1,1,-4,4,1,1 22:1 24:-1,-1,1,1,-1,-1,2,2 32:-7,9,6,2,-2,-1,1,1,-1,-1,1 44:-1 64:1,1,-3,-5,1 98:1,-1,3,-1,1"/><cosine at="0.128s" gainOffsetDb="6" bins="9:-1,2,-4,-1,-1 25:1,1,-1,-1,1,1,-2 32:-4,-9,4,-2,-1,1,1,-1,-1,1 66:2,3,-1 99:1 101:-1"/><cosine at="0.16s" gainOffsetDb="0" bins="7:-1 9:1,3,6,-1,1 15:-1 22:-1 24:1,1,-1,-1,1,1,-2,-2 32:7,-9,-7,-2,2,1,-1,-1,1,1,-1 44:1 64:1,1,-2,-4,1 98:-1,1,-2,1,-1"/><cosine at="0.192s" gainOffsetDb="5" bins="8:1,-1,-3,-4,1,-1,-1 25:-1 27:1,1,-1,-1,2 32:3,9,-4,2,1,-1,-1,1 41:-1 66:1,3,-1 99:-1,-1,1"/><cosine at="0.224s" gainOffsetDb="-3" bins="6:1 8:-1,1,6,2,-2 14:1 16:-1 18:1 20:-1 22:1 24:-1,-1,1,1,-1,-1,2,2 32:-8,9,7,2,-2,-1,1,1,-1,-1,1 44:-1 46:1 66:1,-4,1 98:1,-1,2 102:1"/><cosine at="0.256s" gainOffsetDb="3" bins="8:1,1,-4,3,2,1,-1 25:1 27:-1,-1,1,1,-2 32:-3,-9,4,-2,-1,1,1,-1 41:1 66:-1,2,-1 99:1,1,-1"/><cosine at="0.288s" gainOffsetDb="-7" bins="5:-1 7:1,-1,-2,6,-8,-2,-1,1,1 20:1 22:-1 24:1,1,-1,-1,2,1,-3,-2 32:9,-9,-9,-2,3,1,-2,-1,1,1,-1 44:1 46:-1 48:1 64:1 66:2,-4,1 99:1,-2"/><cosine at="0.32s" gainOffsetDb="1" bins="7:-1 9:1,-1,6 13:1 25:-1 27:1,1,-1,-1,2 32:3,9,-3,2,1,-1,-1,1 41:-1 66:-1,2 100:-1"/><cosine at="0.352s" gainOffsetDb="-8" bins="5:-1,-1,1,1,-2,-6,-9,2,-2,-1,1 17:-1 22:1 24:-1,-1,1,1,-1,-1,2,2 32:-9,8,8,2,-2,-1,1,1,-1 42:1 44:-1 46:1 66:2,-3,1 99:-1,1"/><cosine at="0.384s" gainOffsetDb="-2" bins="0:-1 3:-1,-1 7:-1,-1,1,5,5,-2 14:1,-1,-1,-1 20:-1,-1,1,1,-2,-4,-5,-3,3,5,4,2 32:2,-9,5,1,1,1,1,1,1,1,1,1 46:1,1 49:-1,1,1,-1,-2,-2,-2,2,3,2,1,-1,-1 64:-1,-1,-1,2 70:1 79:1,-1,-1,-1,-1,1,2,2,1 89:-1 100:1"/><cosine at="0.416s" gainOffsetDb="5" bins="8:1 10:-4,1,1 14:-1,1 19:-1,1 22:-1,1,2,-4,4,5,-9,-6,3,-1 32:-1,-1,2,-2,2,-2,1,-1,1,-1,1,-1,1,-1,1,-1 48:1,-1,1,-1,1,-2,2,1,-5,-4,2,-1,1,-1,1,-1 64:1,-1,1,-1,1,-1,1,-1,1 74:1,-1,1,-1 80:1,-1,1,-1,-3,-2,1,-1,1 92:1,-1"/><cosine at="0.448s" gainOffsetDb="9" bins="9:-1,3,-3,-1 22:-1 24:1 26:-2,3,-9,1,-1 32:1 34:-1 52:1,1,-1,-2,-4,2,-1,-1 82:-1,-1,-2,2"/><cosine at="0.48s" gainOffsetDb="8" bins="9:1,-2,4,1,1 22:-1,-1,1,1,-2,-4,-9,2,-1,-1 32:1 53:1 55:-3,1,2 59:-1 82:1,-1,2 86:1"/></g><g at="0.512s" gainDb="-16"><cosine at="0.512s" gainOffsetDb="0" bins="7:1 9:-1,-2,-5,1,-1 21:1,-1,-1,1,2,-2,-8,-9,3,-1,-1 32:1,1 35:-1 52:-1,1,1,-3,5,1,1 60:-1 82:1,1,2,-2"/><cosine at="0.544s" gainOffsetDb="0" bins="7:-1,-1,1,3,5,-1,1 15:-1 19:-1 21:1 23:-1 25:2 27:-9,-4,3 31:-1 33:1 35:-1 52:-1,-1,1,2,4,-2,1,1 82:-1,1,-2,-1,-1"/><cosine at="0.576s" gainOffsetDb="-1" bins="8:1,-1,-4,-3,2 14:-1 21:1 23:-1,-1,1,2,-9,6,3,1,-1 32:-1,1 35:-1 53:-1 55:3,1,-2 59:1 83:-1,-1,1"/><cosine at="0.608s" gainOffsetDb="-1" bins="8:-1,-1,5,-2,-2 14:1 20:-1 22:1,-1,-1,1,2,-7,9,2,2,-1 32:-1,1,1 54:-1,2,-3,-1,-1 83:-1,1,1"/><cosine at="0.64s" gainOffsetDb="0" bins="8:1,1,-4,4,1,1 22:1 24:-1 26:2,-4,9 30:1 32:-1 34:1 54:-1,-1,-3,1,-1 83:1,1,-1"/><cosine at="0.672s" gainOffsetDb="-1" bins="7:1 9:-1,2,-5,-1,-1 22:1,1,-1,-1,2,4,9,-2,1,1 32:-1 34:1 55:-2,-1,1 83:1,-1"/><cosine at="0.704s" gainOffsetDb="-5" bins="7:-1,-1,2,3,7,-1,1 15:-1 22:1,1,-1,-1,2,7,9,-3,1,1 32:-1,-1 54:1,-2,2,1,1 84:-1,1"/><cosine at="0.736s" gainOffsetDb="-6" bins="6:-1,1,1,-1,-5,-6,2,-1,-1,1 17:-1 19:1 21:-1 23:1 25:-2,1,9,6,-3 31:1 33:-1 35:1 54:1 56:3,-1,1 83:-1,1"/><cosine at="0.768s" gainOffsetDb="-7" bins="6:1 8:-1,1,6,3,-2,1,1 21:-1 23:1,1,-1,-1,9,-5,-3,-1,1 32:1,-1 35:1 55:2,2,-1 84:1"/><cosine at="0.8s" gainOffsetDb="0" bins="0:1,-1,-1,1,1,-1,-1,1,1 10:-4,3,2,-1,-1,1,1,1,-1,1,2,2,-3,-6,-8,-9 26:-7,4,-4,4,2,-2 32:-1,2,1,-1,-1,1,1,-1,-1,1,1,-1 45:1,-1,-2,-2 50:2,2,2,1 55:1,-1,1 59:-1,-1,1 63:-1 65:1 67:-1 69:1 71:-1,1,2,3,3,2,1,-1,-1"/><cosine at="0.832s" gainOffsetDb="3" bins="8:-1,-1,3,-4,-1,-1,1 17:-1 19:1,-1,1 23:-2,9,8,-3,1,1,-1,1,1 35:1 47:-1,1,-3,6,-1,1,-1 55:1 73:1,-3,-1,2 78:-1"/><cosine at="0.864s" gainOffsetDb="3" bins="9:1,-1,4 13:1 20:-1 22:1 24:-9,-5,2 28:-1 30:1 46:-1,-1,1,1,5,-1,1 73:-1,2,-2,-1,-1"/><cosine at="0.896s" gainOffsetDb="3" bins="9:-1,-2,-4,1,-1 20:1 22:-1,-1,9,1,-2,-1,1 30:-1 47:-1,1,3,4,-1 53:1 73:1,-1,2,-1,1"/><cosine at="0.928s" gainOffsetDb="2" bins="8:-1,1,4,3,-1,1,1 20:-1,-1,1,1,-9,5,2,1,-1 47:-1 49:3,2,-1 74:-1,-2,1"/><cosine at="0.96s" gainOffsetDb="0" bins="8:1 10:-4,-1,2 14:-1 20:1,1,-1,-2,9,-7,-2,-1,1,1 47:-1,-1,3,-2,-1,-1 74:2 76:-1"/><cosine at="0.992s" gainOffsetDb="-1" bins="8:-1,-1,4,-4,-2,-1,1 19:1 21:-1,1,2,-8,9,1,1,-1,-1 48:-1,3,-3,-1,-1 74:-1,2"/></g><g at="1.024s" gainDb="-17"><cosine at="1.024s" gainOffsetDb="0" bins="7:-1,1,1,-3,5,1,1 15:-1 19:-1 21:1 23:-2,6,-9,-1,-1 29:1 48:-1,2,-3,1,-1 75:-1"/><cosine at="1.056s" gainOffsetDb="0" bins="7:1 9:-1,-1,-5 13:-1 15:1 19:1 21:-1 23:2,-4,9,-1,1 29:-1 48:-1,-1,-3,1 74:1,1"/><cosine at="1.088s" gainOffsetDb="-1" bins="7:-1,-1,1,4,5,-1,1,1,-1 19:-1 21:1,1,-2,-1,-9,1,-1,-1,1 49:-2,-2,1 74:-1"/><cosine at="1.12s" gainOffsetDb="-2" bins="6:-1 8:1,-1,-5,-4,2,-1,-1 20:1,-1,-1,2,4,9,-2,1,1,-1 49:-2,-1,1 74:1,-1"/><cosine at="1.152s" gainOffsetDb="-5" bins="6:1 8:-1,-1,6,-3,-2 14:1 16:-1 18:1 20:-1,1,1,-2,-7,-9,2,-1,-1,1,1 49:-2,2,1 75:1"/><cosine at="1.184s" gainOffsetDb="-6" bins="0:1,1 4:1,1 7:-1,1,2,-6,6,2,1,-1,-1,1,2,-2,-4,-5,-4,2 23:4,9,8,-4,-3,-1,1,-1,-1 32:-1,-1,-1,-1,-1,-1,-1 40:-1,-2,-3,-3,-1,3,3,2 49:-2,2,1,1 63:-1,-2,-2,-1,1,2,2,1,-1,-1 75:-1"/><cosine at="1.216s" gainOffsetDb="5" bins="6:1,-1 9:-1,2,-4 13:-1,1,-1 17:-1,2,-3,3,-3,-9,-6,3,-1,-1,2,-2,1 31:1 32:-1,1,-1 37:1,-1,1,1,-1,2,-3,-5,-2,2,-2,1 50:-1 55:1,-1 64:1,-1,-2,2,2,-1"/><cosine at="1.248s" gainOffsetDb="5" bins="9:1,2,4,-1 14:1,1,-1,-1,1,2,-2,-6,-9,4,-2,-1,1,1,-1,-1 30:1 41:1,1,-2,4,3,1,-1,-1 65:-1,2,-3,1"/><cosine at="1.28s" gainOffsetDb="0" bins="5:-1,-1,1,1,-1,-4,-5,1,-1,-1,1,1,-1,-1,2,2 21:-9,8,6,2,-2,-1,1,1,-1,-1,1 33:-1 35:1 37:-1 39:1 41:-1,1,3,2,-5,1,1 49:-1 65:1,-2,3,-1"/><cosine at="1.312s" gainOffsetDb="6" bins="10:3,2,-1 16:1 18:-1,1,2,-3,9 24:2 26:-1 28:1 30:-1 42:-1,-1,-4,2,-1 66:1,-2"/><cosine at="1.344s" gainOffsetDb="0" bins="8:1,1,-4,3,2,1,-1,-1,1,1,-1,-2,2,7,9,-5 24:2,2,-1,-1,1,1 31:-1 41:1,1,-2,4,2,1,-1,-1 66:-1,2,-1"/><cosine at="1.376s" gainOffsetDb="-2" bins="6:1 8:-1,-1,4,-5,-2,-1,1,-1,-1,1,1,-2,-2,8,-9,-5 24:-2,2,1,-1,-1,1,1,-1 41:-1 43:2,-2,-3 47:1 66:1,-2"/><cosine at="1.408s" gainOffsetDb="3" bins="9:1,-2,5 13:1,1 16:-1 18:1 20:-2,1,-9,2,-2 26:1 28:-1 30:1 42:-1,-1,-3,2,-1 67:1"/><cosine at="1.44s" gainOffsetDb="-5" bins="5:-1 7:1,1,-2,-4,-7,1,-1 15:1,-1,-1,1,2,-2,-9,-9,6,-2,-2,1,1,-1,-1 31:1 33:-1 42:1,-1,4,-1,1 48:-1 66:-1,-2"/><cosine at="1.472s" gainOffsetDb="-3" bins="8:-1,1,5,5,-2,1 15:1,1,-1,-1,2,2,-7,9,4,2,-2,-1,1,1,-1,-1 31:1 41:-1 43:1,-2,-2,-1,1 66:1,1"/><cosine at="1.504s" gainOffsetDb="0" bins="6:-1 8:1 10:-5,-2,2 14:-1 16:1 18:-1,-1,2,2,9,-2,2,1,-1 28:1 30:-1 43:-1,-2,2 66:-1,-1"/></g><g at="1.536s" gainDb="-25"><cosine at="1.536s" gainOffsetDb="0" bins="6:1 8:-1,-1,7,-6,-3,-1,1,-1 17:1,-1,-2,2,9,7,-6,1,2,-1,-1 29:1 31:-1 33:1 42:1,-1,3,-1,1 66:1,1"/><cosine at="1.568s" gainOffsetDb="3" bins="5:1 7:-1,1,2,-4,7,2,1 15:-1,-1,1,1,-2,-2,6,-9,-4,-2,1,1,-1,-1,1,1 43:1,-2,-1,-1 66:-1,-1"/><cosine at="1.6s" gainOffsetDb="9" bins="0:-1,1 3:-1 5:1 7:-1 9:-1 11:-5 13:1,-1,-1,1,2,-1,-2,2,4,-6,-5,-9,-9,-7,-3,2 29:2,1,1 32:1 35:1,-1,-1 39:1,-1,-1,1,1,-1 46:-1,-2,-2,-1,2,3,2,1 55:1 57:-1 61:-1 63:1 71:-1,1,2,3,3,2,1,-1,-1"/><cosine at="1.632s" gainOffsetDb="12" bins="8:-1,1,3,4,-1,1,1 19:1,-1,1 23:-2,9,8,-3,1,1,-1,1,1 35:1 47:-1,1,-3,6,-1,1,-1 55:1 73:1,-3,-1,2 78:-1"/><cosine at="1.664s" gainOffsetDb="12" bins="8:1,-1,-3,-3,1,-1 20:-1 22:1 24:-9,-5,2 28:-1 30:1 46:-1,-1,1,1,5,-1,1 73:-1,2,-2,-1,-1"/><cosine at="1.696s" gainOffsetDb="12" bins="8:-1 10:4,-1,-1 20:1 22:-1,-1,9,1,-2,-1,1 30:-1 47:-1,1,3,4,-1 53:1 73:1,-1,2,-1,1"/><cosine at="1.728s" gainOffsetDb="11" bins="8:1,1,-3,3,1,1 20:-1,-1,1,1,-9,5,2,1,-1 47:-1 49:3,2,-1 74:-1,-2,1"/><cosine at="1.76s" gainOffsetDb="9" bins="9:-1,3,-5,-1,-1 20:1,1,-1,-2,9,-7,-2,-1,1,1 47:-1,-1,3,-2,-1,-1 74:2 76:-1"/><cosine at="1.792s" gainOffsetDb="8" bins="7:-1 9:1,2,5,-1,1 21:-1,1,2,-8,9,1,1,-1,-1 48:-1,3,-3,-1,-1 74:-1,2"/><cosine at="1.824s" gainOffsetDb="8" bins="8:1,-1,-4,-5,1,-1,-1 21:1 23:-2,6,-9,-1,-1 29:1 48:-1,2,-3,1,-1 75:-1"/><cosine at="1.856s" gainOffsetDb="8" bins="8:-1,1,4,3,-2 14:1 21:-1 23:2,-4,9,-1,1 29:-1 48:-1,-1,-3,1 74:1,1"/><cosine at="1.888s" gainOffsetDb="7" bins="8:1,1,-5,3,2 14:-1 21:1,1,-2,-1,-9,1,-1,-1,1 49:-2,-2,1 74:-1"/><cosine at="1.92s" gainOffsetDb="6" bins="7:1,-1,-1,4,-5,-2,-1,1,1 21:-1,-1,2,4,9,-2,1,1,-1 49:-2,-1,1 74:1,-1"/><cosine at="1.952s" gainOffsetDb="3" bins="7:-1 9:2,-3,7,1,1 15:-1 17:1 19:-1,-1,1,1,-2,-7,-9,2,-1,-1,1,1 49:-2,2,1 75:1"/><cosine at="1.984s" gainOffsetDb="-1" bins="0:1 3:1,1 6:1,1,1,-2,-4,-9,2,-1 15:1,1,1,1,1 21:-1,-1,-2,8,6,-8,-5,4,6,5,3 32:-2,-2,1,1,-1,-1,-1 40:-1,-1,-1,-1,-1,-1,-1,-1,-1,-2,2,1,-1,-3,-3,-2 56:2,3,3,2,-1,-1 63:1 65:-1 73:-1,-1 77:-1 79:1,-1,-2,-2,-2,1,2,2,1,-1,-1"/><cosine at="2.016s" gainOffsetDb="11" bins="6:1,-1 9:1,3,4,-1,-1,1,-1,1,-1,1,-1,1,-2,2,-2,2 25:-3,4,5,-9,-6,3,-2 33:1,-1,1 38:-1,1,-1 43:1,-1,1 50:-1,1,1,-2,2,1,-5,-4,2,-1,1 62:-1 67:1 78:-1 80:1,-1,1,-1,-3,-2,1,-1"/></g><g at="2.048s" gainDb="-10"><cosine at="2.048s" gainOffsetDb="0" bins="8:1 10:-3,-2,1 22:-1 24:1 26:-2,3,-9,1,-1 32:1 34:-1 52:1,1,-1,-2,-4,2,-1,-1 82:-1,-1,-2,2"/><cosine at="2.08s" gainOffsetDb="-1" bins="8:-1,-1,3,-2,-1 22:-1,-1,1,1,-2,-4,-9,2,-1,-1 32:1 53:1 55:-3,1,2 59:-1 82:1,-1,2 86:1"/><cosine at="2.112s" gainOffsetDb="-6" bins="7:-1,1,1,-3,5,1,1 15:-1 19:-1 21:1,-1,-1,1,2,-2,-8,-9,3,-1,-1 32:1,1 35:-1 52:-1,1,1,-3,5,1,1 60:-1 82:1,1,2,-2"/><cosine at="2.144s" gainOffsetDb="-6" bins="9:-1,1,-5,-1,-1 21:1 23:-1 25:2 27:-9,-4,3 31:-1 33:1 35:-1 52:-1,-1,1,2,4,-2,1,1 82:-1,1,-2,-1,-1"/><cosine at="2.176s" gainOffsetDb="-7" bins="7:-1,-1,1,3,5,-1,1 15:-1 21:1,1,-1,-1,1,2,-9,6,3,1,-1 32:-1,1 35:-1 53:-1 55:3,1,-2 59:1 83:-1,-1,1"/><cosine at="2.208s" gainOffsetDb="-7" bins="8:1,-1,-4,-4,2,-1,-1 22:1,-1,-1,1,2,-7,9,2,2,-1 32:-1,1,1 54:-1,2,-3,-1,-1 83:-1,1,1"/><cosine at="2.24s" gainOffsetDb="-6" bins="8:-1 10:4,1,-2 14:1 22:1 24:-1 26:2,-4,9 30:1 32:-1 34:1 54:-1,-1,-3,1,-1 83:1,1,-1"/><cosine at="2.272s" gainOffsetDb="-7" bins="8:1,1,-4,4,2,1,-1 22:1 24:-1,-1,2,4,9,-2,1,1 32:-1 55:-2,-1,1 83:1,-1"/><cosine at="2.304s" gainOffsetDb="-11" bins="7:1,-1,-2,4,-6,-1,-1,1,1 17:-1 19:1 21:-1,1,1,-1,-1,2,7,9,-3,1,1 32:-1,-1 35:1 54:1,-2,2,1,1 84:-1,1"/><cosine at="2.336s" gainOffsetDb="-12" bins="7:-1 9:2,1,7,-1,1 15:-1 21:-1 23:1 25:-2,1,9,6,-3 31:1 33:-1 35:1 54:1 56:3,-1,1 83:-1,1"/><cosine at="2.368s" gainOffsetDb="-13" bins="5:-1,-1,1,1,-2,-5,-7,2,-1,-1,1 17:-1 19:1 21:-1 23:1,1,-2,-2,9,-5,-3,-1,1 32:1,-1 35:1 55:2,2,-1 84:1"/><cosine at="2.4s" gainOffsetDb="-9" bins="0:1,-1,-1,1,1,-1,-1,1,1 10:5,4,-1,-1,-1,1,1,-1,-1,1,1,-1,-2,1,2,-2 26:-4,6,-6,4,-2,-7 32:-9,-9,-7,-4,3,3,2,-1,1,1 43:-1,-1,1 47:-1,-1,1,1,-1 53:1 55:1,-1,1 59:-1,-1,1,-1,-2,2,4,5,5,4,2,-1,-1 73:1,-1,-1 77:1 81:1 87:-1 93:1 96:1,1,1,-1,-2,-2,-2,-1 105:1"/><cosine at="2.432s" gainOffsetDb="-3" bins="8:1 10:-4,2,1 14:-1 23:-1 26:-1 28:-1,1,-1,-3 32:7,-9,-6,-2,2,-1,-1 41:1,-1 62:1,-1 65:1,-4,-5,1,-1,-1,1 97:1,-1,-1,-3,2,-1"/><cosine at="2.464s" gainOffsetDb="-1" bins="9:-1,3,-3,-1,-1 25:-1,-1,1,1,-1,-1,2 32:4,9,-5,2,1,-1,-1,1,1,-1 65:-1,3,4,-1 99:-2,1,1"/><cosine at="2.496s" gainOffsetDb="-6" bins="7:-1 9:1,-2,5,1,1 22:1 24:-1,-1,1,1,-1,-1,2,2 32:-7,9,6,2,-2,-1,1,1,-1,-1,1 44:-1 64:1,1,-3,-5,1 98:1,-1,3,-1,1"/><cosine at="2.528s" gainOffsetDb="-3" bins="9:-1,-2,-4,1,-1 25:1,1,-1,-1,1,1,-2 32:-4,-9,4,-2,-1,1,1,-1,-1,1 66:2,3,-1 99:1 101:-1"/></g><g at="2.56s" gainDb="-19"><cosine at="2.56s" gainOffsetDb="0" bins="7:-1,-1,1,4,5,-2,1,1,-1 22:-1 24:1,1,-1,-1,1,1,-2,-2 32:7,-9,-7,-2,2,1,-1,-1,1,1,-1 44:1 64:1,1,-2,-4,1 98:-1,1,-2,1,-1"/><cosine at="2.592s" gainOffsetDb="5" bins="8:1,-1,-4,-2,1 14:-1 25:-1 27:1,1,-1,-1,2 32:3,9,-4,2,1,-1,-1,1 41:-1 66:1,3,-1 99:-1,-1,1"/><cosine at="2.624s" gainOffsetDb="-3" bins="6:1 8:-1,-1,6,-4,-2,-1,1 16:-1 18:1 20:-1 22:1 24:-1,-1,1,1,-1,-1,2,2 32:-8,9,7,2,-2,-1,1,1,-1,-1,1 44:-1 46:1 66:1,-4,1 98:1,-1,2 102:1"/><cosine at="2.656s" gainOffsetDb="3" bins="8:1,1,-4,4,1,1 25:1 27:-1,-1,1,1,-2 32:-3,-9,4,-2,-1,1,1,-1 41:1 66:-1,2,-1 99:1,1,-1"/><cosine at="2.688s" gainOffsetDb="-7" bins="5:-1 7:1 9:-2,3,-9,-1,-2 15:1 20:1 22:-1 24:1,1,-1,-1,2,1,-3,-2 32:9,-9,-9,-2,3,1,-2,-1,1,1,-1 44:1 46:-1 48:1 64:1 66:2,-4,1 99:1,-2"/><cosine at="2.72s" gainOffsetDb="1" bins="7:-1 9:1,3,6,-1,1 25:-1 27:1,1,-1,-1,2 32:3,9,-3,2,1,-1,-1,1 41:-1 66:-1,2 100:-1"/><cosine at="2.752s" gainOffsetDb="-9" bins="4:1,-1,-1,1,1,-2,-8,-8,3,-1,-1,1 17:-1 22:1 24:-1,-1,1,1,-2,-1,3,2 32:-9,8,9,2,-3,-1,2,1,-1,-1,1 44:-1 46:1 48:-1 66:2,-3,1 99:-1,1"/><cosine at="2.784s" gainOffsetDb="-1" bins="6:1 8:-1,1,5,2,-2 14:1 25:1 27:-1 29:1,1,-2 32:-2,-9,3,-2,-1,1 39:-1 41:1 66:-1,2 100:1"/><cosine at="2.816s" gainOffsetDb="-11" bins="4:1 6:-1,-1,2,2,-9,8,3,1,-1,-1,1 18:-1 20:1 22:-1 24:1 26:-1,-1,2,1,-3,-2 32:9,-7,-9,-2,3,1,-2,-1,1 42:-1 44:1 46:-1 48:1 66:2,-3,1 99:1,-1"/><cosine at="2.848s" gainOffsetDb="-2" bins="7:1,-1,-2,4,-6,-2,-1,1,1 25:-1 27:1 29:-1,-1,2 32:1,9,-3,2,1,-1 39:1 41:-1 66:-1,1"/><cosine at="2.88s" gainOffsetDb="-7" bins="5:1 7:-1 9:2,-1,9 13:2 15:-1 17:1 22:1 24:-1 26:1 28:-1 30:2,1 32:-7,4,6,1,-2,-1,1 40:-1 42:1 44:-1 66:1,-2"/><cosine at="2.912s" gainOffsetDb="-4" bins="7:1,1,-2,-5,-7,2,-1,-1,1 25:1 27:-1 29:1 31:-2 32:1,-9,2,-2 37:1 39:-1 41:1 66:-1,1"/><cosine at="2.944s" gainOffsetDb="-11" bins="4:-1,1,1,-1,-2,2,9,8,-4,1,1,-1,-1 24:1 26:-1 28:1 30:-2 32:7,-3,-7,-1,2 38:-1 40:1 42:-1 44:1 66:1,-1"/><cosine at="2.976s" gainOffsetDb="-6" bins="6:-1 8:1,1,-7,2,3,1,-1 16:1 25:-1 27:1 29:-1 31:2 32:-2,9,-2,2 37:-1 39:1 41:-1 66:-1,1"/><cosine at="3.008s" gainOffsetDb="-13" bins="4:-1,-1,1,1,-1,-2,9,-9,-3,-2,1,1,-1,-1,1 20:-1 22:1 24:-1 26:1 28:-1 30:2,-1 32:-7,-2,7 36:-2 38:1 40:-1 42:1 44:-1 66:1,-1"/><cosine at="3.04s" gainOffsetDb="-8" bins="5:1 7:-1 9:2,-5,7 13:1 15:-1 17:1 23:-1 25:1 27:-1 29:1 31:-2 32:2,-9,1,-2 37:1 39:-1 41:1 66:-1,1"/></g><g at="3.072s" gainDb="-32"><cosine at="3.072s" gainOffsetDb="0" bins="3:1 5:-1,-1,1,1,-2,-1,-9,2,-2,-1,1,1,-1,-1 20:1 22:-1 24:1 26:-1 28:1,-1,-2,1 32:6,4,-6,1,2 38:-1 40:1 42:-1 44:1 66:1,-1"/><cosine at="3.104s" gainOffsetDb="3" bins="6:1 8:-1,1,4,6,-2,1,1 16:-1 25:-1 27:1 29:-1,1,2 32:-3,9,1,2,-1,-1 39:1 41:-1 66:-1,1"/><cosine at="3.136s" gainOffsetDb="-8" bins="4:1 6:-1,-1,2,1,-8,-5,4,1,-1,-1,1 22:1 24:-1 26:1,-1,-2,1,3,-2 32:-9,-7,9,-2,-3,1,2,-1,-1 42:1 44:-1 46:1 48:-1 66:1,-1"/><cosine at="3.168s" gainOffsetDb="1" bins="7:1,-1,-1,4,-3,-1,-1 25:1 27:-1 29:1,-1,-2 32:3,-9,-2,-2,1,1 39:-1 41:1 66:-1"/><cosine at="3.2s" gainOffsetDb="-13" bins="0:-2,2,2,-2,-2,2,2,-2,-2,4,-4,4,-4,3,2,-2 16:-2,2,2,-3,-2,3,2,-3,-2,3,2,-4,-2,5,2,-6 32:5,7,-9,7,3,-5,-2,4,2,-3,-1,3,1,-3,-1,2 48:1,-2,-1,2,1,-2 55:2 57:-2 59:2 61:-2 63:2 65:-2,1,1 69:-1 71:1 73:-1 75:1 77:-1 79:1 81:-1,1,1,-1,-1,1,1,-1,-1,1,1,-1,-1,1,1,-1 97:-1,1,1,-1,-1,1,1,-1,-1,1,1,-1,-1,1,1,-1 113:-1,1,1,-1,-1,1,1,-1,-1,1,1,-1,-1,1,1 128:-1,-1,1,1,-1,-1,1,1,-1,-1,1,1,-1,-1,1,1 144:-1,-1,1,1,-1,-1,1,1,-1,-1,1,1,-1,-1,1,1 160:-1,-1,1,1,-1,-1,1,1,-1,-1,1,1,-1,-1,1,1 176:-1,-1,1,1,-1,-1,1,1,-1,-1,1,1,-1,-1,1,1 192:-1,-1,1,1,-1,-1,1,1 201:-1 203:1 205:-1 207:1 209:-1 211:1 213:-1 215:1 217:-1 219:1 221:-1 223:1 225:-1 227:1 229:-1 231:1 233:-1 235:1 237:-1 239:1 241:-1 243:1 245:-1 247:1 249:-1 251:1 253:-1 255:1 257:-1 259:1 261:-1 263:1 265:-1 267:1 269:-1 271:1 273:-1 275:1 277:-1 279:1 281:-1 283:1 285:-1 287:1 289:-1 291:1 293:-1 295:1 297:-1 299:1 301:-1 303:1 305:-1 307:1 309:-1 311:1 313:-1 315:1 317:-1 319:1 321:-1 323:1 325:-1 327:1 329:-1"/></g></g><g id="stochastic-background"><band lo="0" hi="10" knots="0s:-120 3.2s:-120"/><band lo="10" hi="19" knots="0s:-120 3.2s:-120"/><band lo="19" hi="32" knots="0s:-120 3.2s:-120"/><band lo="32" hi="51" knots="0s:-120 3.2s:-120"/><band lo="51" hi="77" knots="0s:-120 3.2s:-120"/><band lo="77" hi="115" knots="0s:-120 3.2s:-120"/><band lo="115" hi="160" knots="0s:-120 3.2s:-120"/><band lo="160" hi="224" knots="0s:-120 3.2s:-120"/><band lo="224" hi="301" knots="0s:-120 3.2s:-120"/><band lo="301" hi="397" knots="0s:-120 3.2s:-120"/><band lo="397" hi="512" knots="0s:-120 3.2s:-120"/></g></audio>
+  <script><![CDATA[
+/*
+ * ExecSVG browser runtime (audio-player v1)
+ * Reads the inline <audio xmlns="urn:audio-mdct"> track (or the public
+ * metadata#av-export-audio wrapper), synthesizes PCM with inverse C-DCT and
+ * plays it after the first user gesture, keeping CSS/SMIL animations in sync.
+ *
+ * No network access, no dynamic eval. Embedded verbatim into generated SVGs.
+ */
+(() => {
+  'use strict';
+  const AUDIO_NS = 'urn:audio-mdct';
+  const HOPS = new Set([128, 192, 256, 384, 512, 576, 768, 1024, 1152, 1536]);
+  const svg = document.documentElement;
+
+  function fail(message) {
+    svg.setAttribute('data-audio-state', 'error');
+    console.warn('[execsvg]', message);
+    throw new Error(message);
+  }
+
+  function parseMarkup(source) {
+    const doc = new DOMParser().parseFromString(source, 'image/svg+xml');
+    if (!doc || !doc.documentElement || doc.getElementsByTagName('parsererror').length) fail('Malformed SVG');
+    return doc;
+  }
+
+  function findTrack() {
+    const direct = Array.from(document.getElementsByTagNameNS(AUDIO_NS, 'audio'));
+    if (direct.length > 1) fail('Expected a single AudioSVG track');
+    if (direct.length === 1) return direct[0];
+    const metas = Array.from(document.getElementsByTagName('metadata'));
+    const meta = metas.find((m) => m.getAttribute('id') === 'av-export-audio');
+    if (!meta) return null;
+    const inner = parseMarkup((meta.textContent || '').trim());
+    const tracks = Array.from(inner.getElementsByTagNameNS(AUDIO_NS, 'audio'));
+    if (tracks.length !== 1) fail('Expected a single AudioSVG track in metadata');
+    return tracks[0];
+  }
+
+  function intAttr(el, name, min, max) {
+    const raw = el.hasAttribute(name) ? el.getAttribute(name) : null;
+    if (raw === null || !/^-?(?:0|[1-9]\d*)$/.test(raw)) fail('Bad integer ' + name);
+    const n = Number(raw);
+    if (!Number.isSafeInteger(n) || n < min || n > max) fail('Out of range ' + name);
+    return n;
+  }
+
+  function frameAt(value, rate, hop, frameCount) {
+    if (!/^(?:0|[1-9]\d*)(?:\.\d{1,7})?s$/.test(value || '')) fail('Bad timestamp');
+    const parts = value.slice(0, -1).split('.');
+    const fraction = parts[1] || '';
+    const divisor = 10n ** BigInt(fraction.length);
+    const numerator = (BigInt(parts[0]) * divisor + BigInt(fraction || '0')) * BigInt(rate);
+    const step = divisor * BigInt(hop);
+    const result = numerator / step;
+    if (numerator % step || result >= BigInt(frameCount)) fail('Timestamp off hop grid');
+    return Number(result);
+  }
+
+  function readModel(track) {
+    const rate = intAttr(track, 'rate', 16000, 24000);
+    const length = intAttr(track, 'samples', 1, 1440000);
+    const profile = track.getAttribute('profile') || '';
+    const m = /^mdct-r(?:16000|24000)-h(\d+)-q9-legacybg$/.exec(profile);
+    const hop = m ? Number(m[1]) : NaN;
+    if (![16000, 24000].includes(rate) || !HOPS.has(hop) || !profile.startsWith('mdct-r' + rate + '-')) fail('Unsupported profile');
+    const noiseGain = Number(track.getAttribute('noiseGain'));
+    const peakLimit = Number(track.getAttribute('peak'));
+    if (!Number.isFinite(noiseGain) || noiseGain < 0 || noiseGain > 2) fail('Bad noiseGain');
+    if (![0, 0.99].includes(peakLimit)) fail('Bad peak');
+    const seconds = track.getAttribute('duration') || '';
+    if (!/^(?:0|[1-9]\d*)(?:\.\d+)?s$/.test(seconds) || Math.abs(parseFloat(seconds) * rate - length) > 0.002) fail('Bad duration');
+    const frameCount = Math.ceil(length / hop) + 1;
+    const bins = new Int8Array(frameCount * hop);
+    const gains = new Int32Array(frameCount);
+    const layers = track.children;
+    const okLayer = (node, id) => node && node.namespaceURI === AUDIO_NS && node.localName === 'g' && node.getAttribute('id') === id;
+    if (layers.length !== 2 || !okLayer(layers[0], 'mdct-main') || !okLayer(layers[1], 'stochastic-background')) fail('Bad audio layers');
+    const main = layers[0];
+    const bg = layers[1];
+    const regionEdges = [hop / 16, hop / 4, hop / 2, hop];
+    let priorStart = -1;
+    let priorFrame = -1;
+    for (const segment of Array.from(main.children)) {
+      const start = frameAt(segment.getAttribute('at'), rate, hop, frameCount);
+      const base = intAttr(segment, 'gainDb', -200, 60);
+      if (segment.localName !== 'g' || segment.namespaceURI !== AUDIO_NS || start % 16 || start <= priorStart) fail('Bad segment');
+      priorStart = start;
+      for (const row of Array.from(segment.children)) {
+        const t = frameAt(row.getAttribute('at'), rate, hop, frameCount);
+        const gain = base + intAttr(row, 'gainOffsetDb', -260, 260);
+        if (row.localName !== 'cosine' || row.namespaceURI !== AUDIO_NS || t < start || t >= start + 16 || t <= priorFrame || gain < -200 || gain > 60) fail('Bad cosine row');
+        priorFrame = t;
+        gains[t] = gain;
+        let nextBin = 0;
+        for (const chunk of (row.getAttribute('bins') || '').split(' ')) {
+          if (!/^\d+:-?\d+(?:,-?\d+)*$/.test(chunk)) fail('Bad bin run');
+          const pair = chunk.split(':');
+          const first = Number(pair[0]);
+          const values = pair[1].split(',');
+          if (!Number.isSafeInteger(first) || first < nextBin || first >= hop || values.length > 16) fail('Bad bin index');
+          nextBin = first + values.length;
+          if (nextBin > regionEdges.find((edge) => edge > first)) fail('Bad bin span');
+          for (let i = 0; i < values.length; i++) {
+            const q = intAttr({ hasAttribute: () => true, getAttribute: () => values[i] }, 'value', -9, 9);
+            bins[t * hop + first + i] = q;
+          }
+        }
+      }
+    }
+    const hz = [0, 150, 300, 500, 800, 1200, 1800, 2500, 3500, 4700, 6200, rate / 2];
+    const edges = hz.map((f) => Math.max(0, Math.min(hop, Math.ceil((f * 2 * hop) / rate - 0.5))));
+    const bands = Array.from(bg.children);
+    if (bands.length !== edges.length - 1) fail('Bad band count');
+    const noise = bands.map((band, index) => {
+      if (band.localName !== 'band' || band.namespaceURI !== AUDIO_NS || intAttr(band, 'lo', 0, hop) !== edges[index] || intAttr(band, 'hi', 0, hop) !== edges[index + 1]) fail('Bad band');
+      const knots = (band.getAttribute('knots') || '').split(' ').map((pair) => {
+        const parts = pair.split(':');
+        if (parts.length !== 2) fail('Bad band knot');
+        const at = frameAt(parts[0], rate, hop, frameCount);
+        const gain = intAttr({ hasAttribute: () => true, getAttribute: () => parts[1] }, 'gain', -120, 10);
+        return [at, gain];
+      });
+      if (knots.length < 2 || knots[0][0] !== 0 || knots[knots.length - 1][0] !== frameCount - 1) fail('Band knots do not span track');
+      for (let i = 1; i < knots.length; i++) if (knots[i][0] <= knots[i - 1][0]) fail('Band knots not increasing');
+      let k = 0;
+      const series = new Float64Array(frameCount);
+      for (let t = 0; t < frameCount; t++) {
+        while (k < knots.length - 2 && t > knots[k + 1][0]) k++;
+        const a = knots[k];
+        const b = knots[k + 1];
+        series[t] = a[1] + ((b[1] - a[1]) * (t - a[0])) / (b[0] - a[0]);
+      }
+      return series;
+    });
+    return { rate, length, hop, frameCount, bins, gains, edges, noise, noiseGain, peakLimit };
+  }
+
+  function synthesize(model) {
+    const { rate, length, hop, frameCount, bins, gains, edges, noise, noiseGain, peakLimit } = model;
+    const width = 2 * hop;
+    const win = new Float64Array(width);
+    for (let j = 0; j < width; j++) win[j] = Math.sin((Math.PI * (j + 0.5)) / width);
+    const bases = [];
+    for (let k = 0; k < hop; k++) {
+      const omega = (Math.PI * (k + 0.5)) / hop;
+      const basis = new Float64Array(width);
+      for (let j = 0; j < width; j++) basis[j] = win[j] * Math.cos(omega * (j + hop / 2 + 0.5));
+      bases.push(basis);
+    }
+    const mix = new Float32Array(length + 3 * hop);
+    const amps = new Float64Array(hop);
+    let seed = 73421;
+    for (let t = 0; t < frameCount; t++) {
+      const offset = t * hop;
+      const scale = Math.pow(10, gains[t] / 20);
+      for (let k = 0; k < hop; k++) {
+        const q = bins[offset + k];
+        amps[k] = q === 0 ? 0 : Math.sign(q) * scale * Math.pow(Math.abs(q) / 9, 2);
+      }
+      for (let b = 0; b < noise.length; b++) {
+        const g = noise[b][t];
+        const amp = g <= -100 ? 0 : noiseGain * Math.pow(10, g / 20) * Math.sqrt(3);
+        for (let k = edges[b]; k < edges[b + 1]; k++) {
+          if (bins[offset + k] !== 0) continue;
+          seed ^= seed << 13;
+          seed ^= seed >>> 17;
+          seed ^= seed << 5;
+          amps[k] = amp * ((seed >>> 0) / 2147483648 - 1);
+        }
+      }
+      for (let k = 0; k < hop; k++) {
+        const amp = amps[k];
+        if (!amp) continue;
+        const basis = bases[k];
+        for (let j = 0; j < width; j++) mix[offset + j] += amp * basis[j];
+      }
+    }
+    const samples = mix.slice(hop, hop + length);
+    let peak = 0;
+    for (let i = 0; i < length; i++) peak = Math.max(peak, Math.abs(samples[i]));
+    if (!Number.isFinite(peak)) fail('Synthesis produced invalid samples');
+    if (peakLimit && peak > peakLimit) {
+      const factor = peakLimit / peak;
+      for (let i = 0; i < length; i++) samples[i] *= factor;
+    }
+    return { samples, rate, duration: length / rate };
+  }
+
+  const track = findTrack();
+  if (!track) return;
+  let decoded;
+  try {
+    decoded = synthesize(readModel(track));
+  } catch (error) {
+    svg.setAttribute('data-audio-state', 'error');
+    console.warn('[execsvg]', error.message);
+    return;
+  }
+  const { samples, rate, duration } = decoded;
+  window.__execsvgRuntime = { samples, rate, duration, state: 'ready', play };
+  let ctx = null;
+  let buffer = null;
+  let sourceNode = null;
+  let startedAt = 0;
+  let raf = 0;
+  let animations = null;
+  let state = 'ready';
+
+  function setState(next) {
+    state = next;
+    window.__execsvgRuntime.state = next;
+    svg.setAttribute('data-audio-state', next);
+  }
+
+  function collectAnimations() {
+    if (animations) return animations;
+    animations = [];
+    try {
+      if (typeof document.getAnimations === 'function') {
+        animations = document.getAnimations();
+        for (const animation of animations) animation.pause();
+      } else if (typeof svg.pauseAnimations === 'function') {
+        svg.pauseAnimations();
+      }
+    } catch {
+      animations = [];
+    }
+    return animations;
+  }
+
+  function tick() {
+    if (state !== 'playing') return;
+    const position = Math.min(duration, Math.max(0, ctx.currentTime - startedAt));
+    svg.setAttribute('data-audio-time', position.toFixed(3));
+    for (const animation of animations || []) {
+      try {
+        animation.currentTime = Math.min(position, duration) * 1000;
+      } catch {
+        /* ignore */
+      }
+    }
+    if (position >= duration || !sourceNode) {
+      setState('ended');
+      try {
+        svg.setCurrentTime(duration);
+      } catch {
+        /* SMIL not available */
+      }
+      return;
+    }
+    raf = requestAnimationFrame(tick);
+  }
+
+  function play() {
+    if (state === 'playing') return Promise.resolve(false);
+    try {
+      const Ctor = window.AudioContext || window.webkitAudioContext;
+      if (!Ctor) fail('WebAudio unavailable');
+      if (!ctx) ctx = new Ctor();
+      if (state !== 'ready' && state !== 'ended') setState('ready');
+      const startPlayback = () => {
+        if (!buffer) {
+          buffer = ctx.createBuffer(1, samples.length, rate);
+          buffer.copyToChannel(samples, 0);
+        }
+        try {
+          if (sourceNode) sourceNode.stop();
+        } catch {
+          /* not started */
+        }
+        const list = collectAnimations();
+        for (const animation of list) {
+          try {
+            animation.currentTime = 0;
+          } catch {
+            /* ignore */
+          }
+        }
+        sourceNode = ctx.createBufferSource();
+        sourceNode.buffer = buffer;
+        sourceNode.connect(ctx.destination);
+        sourceNode.onended = () => {
+          if (state === 'playing') {
+            cancelAnimationFrame(raf);
+            setState('ended');
+          }
+        };
+        startedAt = ctx.currentTime;
+        sourceNode.start(0);
+        setState('playing');
+        cancelAnimationFrame(raf);
+        tick();
+      };
+      if (ctx.state === 'suspended') {
+        const resume = ctx.resume();
+        if (resume && typeof resume.then === 'function') return resume.then(() => { if (ctx.state === 'running') startPlayback(); return ctx.state === 'running'; });
+      }
+      startPlayback();
+      return Promise.resolve(true);
+    } catch (error) {
+      setState('ready');
+      return Promise.resolve(false);
+    }
+  }
+
+  setState('ready');
+  const onGesture = (event) => {
+    if (event.type === 'keydown' && !(event.key === 'Enter' || event.key === ' ')) return;
+    if (state === 'ready' || state === 'ended') {
+      const result = play();
+      if (result && typeof result.catch === 'function') result.catch(() => {});
+    }
+  };
+  window.addEventListener('pointerdown', onGesture, { passive: true });
+  window.addEventListener('keydown', onGesture);
+  svg.style.cursor = 'pointer';
+})();
+]]></script>
+</svg>

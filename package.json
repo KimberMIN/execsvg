@@ -1,0 +1,24 @@
+{
+  "name": "execsvg",
+  "version": "0.1.0",
+  "description": "ExecSVG — 可执行多模态 SVG 引擎：CodeImage / CodeVideo / CodeLanguage / CodeAudio",
+  "type": "module",
+  "bin": {
+    "execsvg": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "samples": "node scripts/build-samples.mjs",
+    "studio": "node src/cli.js studio",
+    "bench": "node bench/run.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "^0.9.12"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}

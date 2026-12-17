@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ExecSVG Studio</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='8' fill='%2312342C'/%3E%3Cpath d='M7.6 19.4 L12.7 8.4 H16.4 L21.4 19.4 M10.1 15.4 H18.9' fill='none' stroke='%23EFD28F' stroke-width='2'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 30 30" aria-hidden="true">
+            <rect width="30" height="30" rx="8" fill="#12342C" />
+            <path d="M7.6 19.4 L12.7 8.4 H16.4 L21.4 19.4 M10.1 15.4 H18.9" fill="none" stroke="#EFD28F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="22.4" cy="8.4" r="2.2" fill="#6ED6AE" />
+          </svg>
+          <span class="brand-name">execsvg</span>
+          <span class="brand-sub">studio</span>
+        </div>
+        <div class="picker">
+          <select id="sampleSelect" aria-label="样例"></select>
+        </div>
+        <div class="spacer"></div>
+        <div id="status" class="status" data-state="idle">
+          <span class="status-dot"></span>
+          <span id="statusText">加载中</span>
+        </div>
+        <button id="btnValidate" class="btn" type="button">校验</button>
+        <button id="btnRender" class="btn primary" type="button">导出 PNG</button>
+      </header>
+      <main class="workspace">
+        <section class="pane editor-pane">
+          <div class="pane-head">
+            <span class="pane-title">code</span>
+            <span id="codeMeta" class="meta"></span>
+          </div>
+          <div class="editor-wrap">
+            <textarea id="code" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="SVG 源码"></textarea>
+          </div>
+        </section>
+        <section class="pane preview-pane">
+          <div class="pane-head">
+            <span class="pane-title">preview</span>
+            <div class="chips" id="kindChips">
+              <span class="chip" data-kind="image">CodeImage</span>
+              <span class="chip" data-kind="video">CodeVideo</span>
+              <span class="chip" data-kind="language">CodeLanguage</span>
+              <span class="chip" data-kind="audio">CodeAudio</span>
+            </div>
+          </div>
+          <div class="stage">
+            <div class="stage-frame">
+              <iframe id="frame" title="SVG 预览" sandbox="allow-scripts"></iframe>
+            </div>
+          </div>
+        </section>
+        <aside class="pane inspector-pane">
+          <div class="tabs" role="tablist">
+            <button class="tab on" data-tab="report" role="tab" type="button">校验</button>
+            <button class="tab" data-tab="layers" role="tab" type="button">图层</button>
+            <button class="tab" data-tab="audio" role="tab" type="button">音频</button>
+          </div>
+          <div class="tab-body">
+            <section id="tab-report" class="tabpanel on"></section>
+            <section id="tab-layers" class="tabpanel"></section>
+            <section id="tab-audio" class="tabpanel"></section>
+          </div>
+        </aside>
+      </main>
+    </div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

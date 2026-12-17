@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" data-execsvg="motion">
+  <defs>
+    <linearGradient id="dawn-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F9EDDB"/>
+      <stop offset="0.55" stop-color="#F4D6B4"/>
+      <stop offset="1" stop-color="#EDBB94"/>
+    </linearGradient>
+    <linearGradient id="dawn-sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FAD08B"/>
+      <stop offset="1" stop-color="#E87353"/>
+    </linearGradient>
+    <radialGradient id="sun-aura" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE6BC" stop-opacity="0.9"/>
+      <stop offset="0.55" stop-color="#FFCF9A" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFCF9A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hill-far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#93B4A5"/>
+      <stop offset="1" stop-color="#B9CEC0"/>
+    </linearGradient>
+    <linearGradient id="hill-mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5C887B"/>
+      <stop offset="1" stop-color="#7FA192"/>
+    </linearGradient>
+    <linearGradient id="hill-near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E564E"/>
+      <stop offset="1" stop-color="#3F6C60"/>
+    </linearGradient>
+    <linearGradient id="hill-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1C3E36"/>
+      <stop offset="1" stop-color="#112923"/>
+    </linearGradient>
+    <style>
+      @keyframes sun-rise { from { transform: translateY(26px); } to { transform: translateY(-10px); } }
+      @keyframes cloud-drift { from { transform: translateX(-26px); } to { transform: translateX(26px); } }
+      @keyframes cloud-drift-slow { from { transform: translateX(20px); } to { transform: translateX(-18px); } }
+      @keyframes bird-flap { from { transform: scaleY(1); } to { transform: scaleY(0.35); } }
+      @keyframes aura-pulse { from { opacity: 0.55; } to { opacity: 0.95; } }
+      @keyframes mist-slide { from { transform: translateX(-26px); } to { transform: translateX(30px); } }
+      .sun-rise { animation: sun-rise 5.2s ease-in-out infinite alternate; }
+      .cloud-a { animation: cloud-drift 15s ease-in-out infinite alternate; }
+      .cloud-b { animation: cloud-drift-slow 19s ease-in-out infinite alternate; }
+      .bird { transform-box: fill-box; transform-origin: center; animation: bird-flap 1.5s ease-in-out infinite alternate; }
+      .aura { animation: aura-pulse 3.6s ease-in-out infinite alternate; }
+      .mist { animation: mist-slide 12s ease-in-out infinite alternate; }
+    </style>
+  </defs>
+  <g id="sky">
+    <rect width="960" height="560" fill="url(#dawn-sky)"/>
+  </g>
+  <g id="sun" class="sun-rise">
+    <circle class="aura" cx="512" cy="252" r="210" fill="url(#sun-aura)"/>
+    <circle cx="512" cy="252" r="112" fill="none" stroke="#F3B48A" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="2 10"/>
+    <circle cx="512" cy="252" r="76" fill="url(#dawn-sun)"/>
+  </g>
+  <g id="clouds">
+    <g class="cloud-a">
+      <path d="M128,118 C178,98 232,104 276,118 C302,126 332,130 366,130 C312,140 236,142 178,136 C156,133 140,128 128,118 Z" fill="#FFF7EB" opacity="0.78"/>
+    </g>
+    <g class="cloud-b">
+      <path d="M650,92 C690,78 742,82 778,96 C806,106 838,110 876,112 C826,122 744,122 700,116 C676,112 660,102 650,92 Z" fill="#FFF7EB" opacity="0.62"/>
+    </g>
+  </g>
+  <g id="birds" fill="none" stroke="#3D564F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <g class="bird"><path d="M652,172 q10,-11 20,0 q10,-11 20,0"/></g>
+    <g class="bird" style="animation-delay:-0.5s"><path d="M708,142 q8,-9 16,0 q8,-9 16,0"/></g>
+    <g class="bird" style="animation-delay:-1s"><path d="M752,182 q7,-8 14,0 q7,-8 14,0"/></g>
+  </g>
+  <g id="ridges-far">
+    <path d="M0,332 C120,300 190,330 280,318 C360,306 420,274 500,300 C570,322 640,310 710,294 C790,276 870,316 960,306 L960,560 L0,560 Z" fill="url(#hill-far)" opacity="0.88"/>
+  </g>
+  <g id="mist-back" class="mist">
+    <path d="M60,356 C220,340 380,352 540,346 C700,340 820,354 940,344 C800,372 620,372 470,370 C300,368 180,374 60,356 Z" fill="#FFF3E0" opacity="0.5"/>
+  </g>
+  <g id="ridges-mid">
+    <path d="M0,382 C110,346 220,342 310,368 C390,390 440,360 520,372 C610,386 690,336 780,342 C860,347 910,372 960,366 L960,560 L0,560 Z" fill="url(#hill-mid)" opacity="0.96"/>
+  </g>
+  <g id="mist-mid" class="mist" style="animation-delay:-4s">
+    <path d="M140,404 C300,388 470,400 620,394 C740,388 840,402 920,394 C780,420 620,422 480,418 C340,414 250,420 140,404 Z" fill="#FFEFD8" opacity="0.38"/>
+  </g>
+  <g id="ridges-near">
+    <path d="M0,432 C120,402 200,420 300,438 C420,460 500,404 620,418 C720,430 820,406 960,430 L960,560 L0,560 Z" fill="url(#hill-near)"/>
+  </g>
+  <g id="ridges-front">
+    <path d="M0,486 C160,456 280,470 380,492 C480,514 560,486 660,478 C760,470 850,498 960,482 L960,560 L0,560 Z" fill="url(#hill-front)"/>
+    <g stroke="#7FA896" stroke-opacity="0.35" stroke-width="1.4" fill="none">
+      <path d="M780,496 C800,488 820,486 840,488"/>
+      <path d="M120,478 C150,470 180,470 210,476"/>
+      <path d="M560,494 C590,488 620,488 650,492"/>
+    </g>
+  </g>
+  <g id="typography">
+    <text x="84" y="92" font-family="'Avenir Next','Helvetica Neue',sans-serif" font-size="12" letter-spacing="3.6" fill="#5B6F66">EXECSVG · CODEVIDEO 02</text>
+    <text x="78" y="172" font-family="'Songti SC','STSong','Noto Serif SC',serif" font-size="64" font-weight="600" letter-spacing="8" fill="#1D3A33">晨光</text>
+    <rect x="84" y="196" width="40" height="2" rx="1" fill="#D07854"/>
+    <text x="84" y="222" font-family="'Avenir Next','PingFang SC',sans-serif" font-size="13" letter-spacing="1.6" fill="#4F685E">日出有曜 · 山影四重</text>
+  </g>
+  <g id="footer">
+    <text x="84" y="522" font-family="'Avenir Next','Helvetica Neue',sans-serif" font-size="10.5" letter-spacing="2.6" fill="#9BB8AA">CodeImage · CodeVideo · CodeLanguage</text>
+    <text x="876" y="522" text-anchor="end" font-family="'Avenir Next','Helvetica Neue',sans-serif" font-size="10.5" letter-spacing="2.6" fill="#9BB8AA">ExecSVG 1.0</text>
+  </g>
+</svg>

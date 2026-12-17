@@ -1,0 +1,136 @@
+{
+  "name": "ExecSVG gold seed v0.1",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "image-ink-garden",
+      "title": "静态山水 · CodeImage",
+      "file": "samples/ink-garden.svg",
+      "category": "CodeImage",
+      "expect": {
+        "valid": true,
+        "render": true,
+        "metrics": {
+          "namedGroupsMin": 8,
+          "pathsMin": 20,
+          "textIncludes": ["山色有无中"],
+          "animationsEquals": 0,
+          "scriptsEquals": 0
+        }
+      }
+    },
+    {
+      "id": "video-morning-rise",
+      "title": "日出动效 · CodeVideo",
+      "file": "samples/morning-rise.svg",
+      "category": "CodeVideo",
+      "expect": {
+        "valid": true,
+        "render": true,
+        "metrics": {
+          "namedGroupsMin": 8,
+          "animationsMin": 4,
+          "textIncludes": ["晨光"],
+          "scriptsEquals": 0
+        }
+      }
+    },
+    {
+      "id": "language-poem",
+      "title": "春晓竖排 · CodeLanguage",
+      "file": "samples/poem-chunxiao.svg",
+      "category": "CodeLanguage",
+      "expect": {
+        "valid": true,
+        "render": true,
+        "metrics": {
+          "textsMin": 8,
+          "animationsEquals": 0,
+          "textIncludes": ["春眠不觉晓", "处处闻啼鸟", "夜来风雨声", "花落知多少", "孟浩然"]
+        }
+      }
+    },
+    {
+      "id": "combo-chime-card",
+      "title": "四类代码合一 · CodeAudio 卡片",
+      "file": "samples/chime-card.svg",
+      "category": "combo",
+      "expect": {
+        "valid": true,
+        "render": true,
+        "metrics": {
+          "animationsMin": 2,
+          "scriptsEquals": 1,
+          "audioTracksEquals": 1,
+          "textIncludes": ["第一声", "CodeAudio"],
+          "audio": { "minDuration": 3.1, "maxDuration": 3.3, "rate": 16000, "minCosineRows": 50, "minBands": 10, "minRms": 0.01 }
+        }
+      }
+    },
+    {
+      "id": "reject-external-href",
+      "title": "拒绝外链引用",
+      "inline": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 80\"><defs><linearGradient id=\"g\"><stop offset=\"0\" stop-color=\"#111\"/></linearGradient></defs><rect width=\"120\" height=\"80\" fill=\"url(#g)\"/><use href=\"https://example.com/evil.svg#x\"/></svg>",
+      "category": "negative",
+      "expect": { "valid": false, "errorCodesInclude": ["attr.external-reference"] }
+    },
+    {
+      "id": "reject-event-handler",
+      "title": "拒绝内联事件",
+      "inline": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 80\"><g id=\"a\"><rect width=\"120\" height=\"80\" onclick=\"alert(1)\"/></g></svg>",
+      "category": "negative",
+      "expect": { "valid": false, "errorCodesInclude": ["attr.event-handler"] }
+    },
+    {
+      "id": "reject-unresolved-ref",
+      "title": "拒绝悬空引用",
+      "inline": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 80\"><g id=\"a\"><rect width=\"120\" height=\"80\" fill=\"url(#missing)\"/><circle cx=\"20\" cy=\"20\" r=\"4\" fill=\"url(#alsoMissing)\"/></g></svg>",
+      "category": "negative",
+      "expect": { "valid": false, "errorCodesInclude": ["ref.unresolved"] }
+    },
+    {
+      "id": "reject-duplicate-id",
+      "title": "拒绝重复 id",
+      "inline": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 80\"><g id=\"layer\"><rect width=\"40\" height=\"40\"/></g><g id=\"layer\"><circle cx=\"70\" cy=\"40\" r=\"20\"/></g></svg>",
+      "category": "negative",
+      "expect": { "valid": false, "errorCodesInclude": ["id.duplicate"] }
+    },
+    {
+      "id": "reject-unknown-element",
+      "title": "拒绝子集外元素",
+      "inline": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 80\"><g id=\"a\"><foreignObject width=\"100\" height=\"60\"><div xmlns=\"http://www.w3.org/1999/xhtml\">html</div></foreignObject></g></svg>",
+      "category": "negative",
+      "expect": { "valid": false, "errorCodesInclude": ["element.unknown"] }
+    },
+    {
+      "id": "reject-doctype",
+      "title": "拒绝 DOCTYPE / ENTITY",
+      "inline": "<!DOCTYPE svg [<!ENTITY xxe SYSTEM \"file:///etc/passwd\">]><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 10 10\"><g id=\"a\"><text x=\"1\" y=\"5\">&xxe;</text></g></svg>",
+      "category": "negative",
+      "expect": { "valid": false, "errorCodesInclude": ["xml.parse"] }
+    },
+    {
+      "id": "static-only-rejects-motion",
+      "title": "staticOnly 拒绝动效",
+      "file": "samples/morning-rise.svg",
+      "staticOnly": true,
+      "category": "negative",
+      "expect": { "valid": false, "errorCodesInclude": ["animation.not-static"] }
+    },
+    {
+      "id": "static-only-rejects-audio-script",
+      "title": "staticOnly 拒绝脚本与音频",
+      "file": "samples/chime-card.svg",
+      "staticOnly": true,
+      "category": "negative",
+      "expect": { "valid": false, "errorCodesInclude": ["script.forbidden", "audio.not-static"] }
+    },
+    {
+      "id": "reject-bad-audio-profile",
+      "title": "拒绝伪造的音频 profile",
+      "inline": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 80\"><g id=\"a\"><rect width=\"120\" height=\"80\" fill=\"#224433\"/></g><audio xmlns=\"urn:audio-mdct\" profile=\"mdct-r16000-h512-q9-legacybg\" rate=\"16000\" samples=\"512\" duration=\"0.032s\" noiseGain=\"0.5\" peak=\"0.99\"><g id=\"mdct-main\"><g at=\"0s\" gainDb=\"0\"><cosine at=\"0s\" gainOffsetDb=\"0\" bins=\"1:1\"/></g></g><g id=\"stochastic-background\"><band lo=\"0\" hi=\"10\" knots=\"0s:-120 0.032s:-120\"/></g></audio></svg>",
+      "category": "negative",
+      "expect": { "valid": false, "errorCodesInclude": ["audio.invalid"] }
+    }
+  ]
+}
