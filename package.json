@@ -10,7 +10,9 @@
     "test": "node --test",
     "samples": "node scripts/build-samples.mjs",
     "studio": "node src/cli.js studio",
-    "bench": "node bench/run.mjs"
+    "bench": "node bench/run.mjs",
+    "guard": "node scripts/agent-guard.mjs",
+    "guard:test": "node --test scripts/agent-guard.spec.mjs"
   },
   "engines": {
     "node": ">=24"

@@ -1,0 +1,27 @@
+# Default owner for the ExecSVG pilot repository.
+* @KimberMIN
+
+# Protected paths (mirror .agent/policy.json).
+# Plan A note: the human opens PRs from local agent branches, so GitHub cannot
+# enforce "review from Code Owners" on self-authored PRs yet. These entries are
+# the ownership map for Phase 0 and become enforceable once Plan B (bot PR author)
+# and branch protection "Require review from Code Owners" are enabled.
+/.github/ @KimberMIN
+/.agent/ @KimberMIN
+/.agents/ @KimberMIN
+/AGENTS.md @KimberMIN
+/docs/agent/ @KimberMIN
+/scripts/agent-guard.mjs @KimberMIN
+/scripts/agent-guard.spec.mjs @KimberMIN
+/package.json @KimberMIN
+/package-lock.json @KimberMIN
+
+# P1 core paths (pre-approval required; see docs/agent/RUNBOOK.md).
+/src/validate.js @KimberMIN
+/src/xml.js @KimberMIN
+/src/audio.js @KimberMIN
+/src/wav.js @KimberMIN
+/src/audio-card.js @KimberMIN
+/docs/spec-1.0.md @KimberMIN
+/samples/ @KimberMIN
+/scripts/build-samples.mjs @KimberMIN
