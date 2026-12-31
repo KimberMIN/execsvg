@@ -1,0 +1,60 @@
+{
+  "id": "pilot-001",
+  "title": "示例：Studio 图层列表支持键盘折叠",
+  "risk": "P0",
+  "window": "day",
+  "owner": "dev-agent",
+  "base_sha": "replace-with-base-commit",
+  "write_scope": [
+    "studio/**",
+    "src/studio-server.js",
+    "test/studio.test.js"
+  ],
+  "forbidden_paths": [
+    "samples/**"
+  ],
+  "acceptance": [
+    {
+      "id": "AC1",
+      "given": "Studio 已加载 morning-rise.svg 并打开图层面板",
+      "when": "聚焦图层树并用键盘折叠 / 展开一个分组",
+      "then": "分组折叠状态改变，其他图层不受影响",
+      "evidence": [
+        "e2e_video",
+        "unit_log"
+      ]
+    },
+    {
+      "id": "AC2",
+      "given": "图层树处于折叠状态",
+      "when": "重新选择样例或刷新页面",
+      "then": "默认状态恢复为全展开，不出现控制台错误",
+      "evidence": [
+        "e2e_video"
+      ]
+    }
+  ],
+  "verification": {
+    "commands": [
+      "npm test",
+      "npm run guard:test"
+    ],
+    "ui_flows": [
+      "studio-load-sample",
+      "studio-layers-keyboard"
+    ],
+    "record_video": true,
+    "bombadil": false
+  },
+  "budget": {
+    "tokens": 150000,
+    "wall_minutes": 90,
+    "max_attempts": 3
+  },
+  "approval": {
+    "required": false,
+    "approver": null,
+    "record": null,
+    "approved_at": null
+  }
+}

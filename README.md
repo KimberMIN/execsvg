@@ -82,6 +82,10 @@ node src/cli.js audio-decode samples/chime-card.svg -o build/chime.wav
 
 Studio 只绑定 `127.0.0.1`，没有鉴权，不要直接暴露到公网。
 
+## Agent 协作（Phase 0 试点）
+
+仓库内的 Agent 工作约定、证据模板、路径守卫与 GitHub 设置见 [AGENTS.md](AGENTS.md) 与 [docs/agent/RUNBOOK.md](docs/agent/RUNBOOK.md)。
+
 ## 工程结构
 
 ```
